@@ -492,15 +492,6 @@ export default function SelectedWorkSection() {
             >
               {visibleCount >= PROJECTS.length ? 'COLLAPSE TO 3' : 'EXPAND ALL'}
             </button>
-            <div>
-              <span className="text-[9px] text-neutral-500 uppercase tracking-wider block mb-1 font-mono">TECHNOLOGY</span>
-              <div className="relative">
-                <button className="px-3 py-1.5 rounded-none bg-[#0b0c10] border border-[#1e232d] text-neutral-300 text-[11px] font-mono flex items-center justify-between gap-5 min-w-[170px] hover:border-neutral-500 transition-colors">
-                  <span>All technologies</span>
-                  <span className="text-[8px] text-neutral-400">▼</span>
-                </button>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -605,13 +596,16 @@ export default function SelectedWorkSection() {
                   </div>
                   <div className="space-y-2 pt-3 border-t border-[#181d27] font-mono text-xs">
                     <div className="flex items-center space-x-5 text-neutral-300">
-                      <a
-                        className="hover:text-[#bbf451] flex items-center gap-1 transition-colors"
-                        href={c.url || '#'}
-                        {...(c.url ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                      >
-                        {c.urlLabel || 'View project'} ↗
-                      </a>
+                      {c.url && (
+                        <a
+                          className="hover:text-[#bbf451] flex items-center gap-1 transition-colors"
+                          href={c.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {c.urlLabel || 'View project'} ↗
+                        </a>
+                      )}
                       <button
                         type="button"
                         onClick={() => setSelectedProject(c)}
