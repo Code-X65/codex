@@ -1,28 +1,301 @@
 import { useState } from 'react'
 import { smoothScrollTo } from '../../utils/scrollHelper'
+import CaseStudyDrawer from './CaseStudyDrawer'
 
 const PROJECTS = [
   {
-    "num": "01 - SCRAPPER - AUTOMATION - DATA API [FREELANCE CLIENT DELIV]",
-    "badge": "FEATURED CASE STUDY",
-    "title": "WHreek-Fuelbot-API",
-    "desc": "A production fuel-price API covering roughly 83,000 stations across 27 European countries, delivered to a freelance client who needed reliable programmatic access to fuel prices that only exist behind a Cloudflare-protected source with no public API. The service combines a persistent scraping cluster, caching strategies, and resilient error recovery.",
+    "num": "01 - EDTECH LMS PLATFORM // CORE CONNECT ACADEMY",
+    "badge": "FEATURED",
+    "title": "Core Connect Academy",
+    "desc": "A learning management platform designed to support students, tutors, and administrators. Incorporates student and tutor dashboards, lesson management, learning progress tracking, administrative governance, authentication, and subscription management.",
     "tags": [
+      "React",
       "Node.js",
-      "Express",
-      "API",
-      "Prisma",
-      "PostgreSQL",
-      "Web scraping",
-      "Caching",
-      "Freelance"
+      "REST APIs",
+      "SQL",
+      "RBAC",
+      "Subscriptions",
+      "EdTech"
     ],
-    "img": "/projects/fuelbot-dashboard.jpg",
-    "alt": "WHreek-Fuelbot-API dashboard",
-    "featured": true
+    "img": "/projects/coreconnect.jpg",
+    "alt": "Core Connect Academy learning management platform preview",
+    "url": "https://www.coreconnectacademy.com/",
+    "featured": true,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "Core learning management flows for students, tutors, and platform administrators.",
+        "deliverables": [
+          "Student & tutor dashboards with lesson management",
+          "Learning progress tracking and course access control",
+          "Authentication, RBAC, and subscription management"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "Role-based LMS dashboards, lesson delivery, progress tracking, and subscription billing.",
+        "outOfScope": "Native mobile apps and third-party marketplace integrations beyond core academy workflows."
+      },
+      "roleSummary": "Full-Stack & Backend Engineer — contributed to backend architecture, business logic, API integration, and ongoing application improvements.",
+      "challenges": [
+        "Coordinating distinct permissions and views across student, tutor, and admin roles.",
+        "Keeping subscription state and lesson access synchronized reliably."
+      ]
+    }
   },
   {
-    "num": "02 - LEGACY WEB2 PROJECT",
+    "num": "02 - FINTECH WEB2 PROJECT",
+    "badge": null,
+    "title": "flexchange website",
+    "desc": "Flexchange is a high-conversion marketing website for a Nigerian gift card exchange platform. Built with Next.js 14 and Tailwind CSS, it showcases seamless onboarding flows, persuasive copy, and a modal-based trade initiation system. The site highlights benefits like unbeatable rates, customer testimonials, and a simple three-step process to guide users from interest to trade execution.",
+    "tags": [
+      "Next.js 14",
+      "Tailwind CSS",
+      "React",
+      "Marketing",
+      "Fintech",
+      "Gift Cards"
+    ],
+    "img": "/projects/flexchange.jpg",
+    "alt": "Flexchange website preview",
+    "url": "https://www.flexchange.online/",
+    "featured": false,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "High-conversion marketing website and trade-initiation flow for a Nigerian gift card exchange platform.",
+        "deliverables": [
+          "Responsive landing sections highlighting rates and social proof",
+          "Three-step onboarding walkthrough",
+          "Modal-based trade initiation flow"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "Public marketing site, onboarding flows, and trade initiation entry points.",
+        "outOfScope": "Back-office settlement engine and internal treasury tooling."
+      },
+      "roleSummary": "Frontend Engineer — built responsive marketing pages and interactive trade-initiation modals with Next.js 14 and Tailwind CSS.",
+      "challenges": [
+        "Communicating trust and transparent exchange steps clearly for first-time visitors.",
+        "Maintaining fast page loads and crisp mobile responsiveness across hero and modal flows."
+      ]
+    }
+  },
+  {
+    "num": "03 - HEALTHTECH WEB2 PROJECT",
+    "badge": null,
+    "title": "denurx landing page",
+    "desc": "This React project is a landing page for a telemedicine mobile app that connects patients with healthcare providers. The primary objective of the landing page is to provide information about the app, its features, benefits, and services. It also includes a form for onboarding two user types: patients and healthcare providers using mailchimp.",
+    "tags": [
+      "React",
+      "Tailwind CSS",
+      "Telemedicine",
+      "Healthcare",
+      "Mailchimp"
+    ],
+    "img": "/projects/denurx.png",
+    "alt": "Denurx telemedicine landing page preview",
+    "url": "https://denurx.com/",
+    "featured": false,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "Telemedicine landing page introducing the mobile app and capturing onboarding signups for two distinct user groups.",
+        "deliverables": [
+          "Feature and service overview sections",
+          "Dual-audience onboarding form for patients and healthcare providers",
+          "Mailchimp integration for signup collection"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "Public product landing page and dual-role Mailchimp onboarding capture.",
+        "outOfScope": "In-app video consultation rooms and electronic medical records."
+      },
+      "roleSummary": "Frontend Engineer — implemented the landing page UI and dual-audience Mailchimp onboarding workflow in React and Tailwind CSS.",
+      "challenges": [
+        "Tailoring messaging and form fields cleanly for both patients and healthcare providers on one page.",
+        "Ensuring reliable form validation and Mailchimp submission feedback."
+      ]
+    }
+  },
+  {
+    "num": "04 - HR SAAS // FULL-STACK SOFTWARE ENGINEER · REMOTE",
+    "badge": "REMOTE",
+    "title": "BrightHR",
+    "category": "HR SaaS",
+    "role": "Full-Stack Software Engineer",
+    "arrangement": "Remote",
+    "desc": "Developed HR management features for employee records, leave requests, shift scheduling, and administrative workflows.",
+    "contributions": [
+      "Employee self-service",
+      "Approval workflows",
+      "REST APIs",
+      "Role-based access"
+    ],
+    "tags": [
+      "React.js",
+      "Node.js",
+      "PostgreSQL",
+      "JWT"
+    ],
+    "img": "/projects/brighthr.png",
+    "alt": "BrightHR HR management platform preview",
+    "url": "https://www.brighthr.com/",
+    "urlLabel": "Product website",
+    "featured": false,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "Core HR management workflows covering employee records, leave requests, shift scheduling, and administrative controls.",
+        "deliverables": [
+          "Employee self-service portal for profiles and leave requests",
+          "Manager approval workflows and shift scheduling views",
+          "RESTful APIs and role-based access control"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "Employee records, leave & absence approvals, shift scheduling, and RBAC.",
+        "outOfScope": "External payroll tax filing and third-party hardware time-clock firmware."
+      },
+      "roleSummary": "Full-Stack Software Engineer (Remote) — worked across frontend interfaces, REST APIs, and role-based administrative workflows.",
+      "challenges": [
+        "Modeling overlapping leave, shift, and approval states without conflicting schedules.",
+        "Enforcing strict role-based access boundaries across employee and admin endpoints."
+      ]
+    }
+  },
+  {
+    "num": "05 - RETAIL & INVENTORY MANAGEMENT // BACKEND ENGINEER · REMOTE",
+    "badge": "REMOTE",
+    "title": "Brightpearl",
+    "category": "Retail and inventory management",
+    "role": "Backend Engineer",
+    "arrangement": "Remote",
+    "desc": "Developed backend services supporting inventory, order management, purchasing, and retail operations.",
+    "contributions": [
+      "Inventory APIs",
+      "Order processing",
+      "Database modelling",
+      "Third-party integrations"
+    ],
+    "tags": [
+      "Fastify",
+      "PostgreSQL",
+      "Redis",
+      "REST API"
+    ],
+    "img": "/projects/brightpearl.jpg",
+    "alt": "Brightpearl retail operations platform preview",
+    "url": "https://www.brightpearl.com/",
+    "urlLabel": "Product website",
+    "featured": false,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "Backend services supporting multichannel inventory, order management, purchasing, and retail operations.",
+        "deliverables": [
+          "Inventory and order processing REST APIs",
+          "Relational database modeling for stock and purchase workflows",
+          "Third-party channel and webhook integrations"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "Backend inventory services, order lifecycle APIs, database modeling, and external integrations.",
+        "outOfScope": "Point-of-sale hardware drivers and storefront theme rendering."
+      },
+      "roleSummary": "Backend Engineer (Remote) — designed and maintained backend services, database schemas, and third-party retail integrations.",
+      "challenges": [
+        "Keeping inventory counts consistent across concurrent order updates and external webhooks.",
+        "Optimizing relational queries and caching for high-frequency stock lookups."
+      ]
+    }
+  },
+  {
+    "num": "06 - EDTECH // FULL-STACK SOFTWARE ENGINEER · REMOTE",
+    "badge": "REMOTE",
+    "title": "SchoolKit",
+    "category": "EdTech",
+    "role": "Full-Stack Software Engineer",
+    "arrangement": "Remote",
+    "desc": "Developed school management features for student records, attendance, fee tracking, results, and parent access.",
+    "contributions": [
+      "Administrative dashboards",
+      "Academic workflows",
+      "Payment integration",
+      "API development"
+    ],
+    "tags": [
+      "Next.js",
+      "Node.js",
+      "Paystack",
+      "IndexedDB"
+    ],
+    "img": "/projects/schoolkit.jpg",
+    "alt": "SchoolKit school management system preview",
+    "url": "https://schoolkit.ng/",
+    "urlLabel": "Product website",
+    "featured": false,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "School management workflows for student records, attendance, fee tracking, academic results, and parent access.",
+        "deliverables": [
+          "Administrative dashboards and academic record workflows",
+          "Fee tracking and Paystack payment integration",
+          "Attendance, results, and parent-facing APIs"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "School administration, student records, attendance, results, fee collection, and parent access.",
+        "outOfScope": "Custom hardware biometric scanners and external accounting ERP suites."
+      },
+      "roleSummary": "Full-Stack Software Engineer (Remote) — built administrative dashboards, academic APIs, payment integration, and offline-capable data flows.",
+      "challenges": [
+        "Supporting reliable school operations and local caching under intermittent connectivity.",
+        "Reconciling fee payment statuses cleanly with Paystack webhooks and student records."
+      ]
+    }
+  },
+  {
+    "num": "07 - PROJECT MANAGEMENT & COLLABORATION // FRONTEND ENGINEER · REMOTE",
+    "badge": "REMOTE",
+    "title": "Superthread",
+    "category": "Project management and team collaboration",
+    "role": "Frontend Engineer",
+    "arrangement": "Remote",
+    "desc": "Developed interactive interfaces for managing projects, tasks, documentation, and team workflows.",
+    "contributions": [
+      "Kanban boards",
+      "Task management",
+      "Responsive interfaces",
+      "API integration"
+    ],
+    "tags": [
+      "React.js",
+      "TypeScript",
+      "Zustand",
+      "TanStack Query"
+    ],
+    "img": "/projects/superthread.jpg",
+    "alt": "Superthread project management platform preview",
+    "url": "https://www.superthread.com/",
+    "urlLabel": "Product website",
+    "featured": false,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "Interactive frontend interfaces for managing projects, tasks, documentation, and team workflows.",
+        "deliverables": [
+          "Interactive Kanban boards and task management views",
+          "Responsive project and documentation interfaces",
+          "Client state synchronization and REST API integration"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "Frontend task, board, and workspace interfaces plus API integration.",
+        "outOfScope": "Backend search indexing infrastructure and native desktop wrappers."
+      },
+      "roleSummary": "Frontend Engineer (Remote) — built responsive, interactive project and Kanban interfaces with TypeScript, Zustand, and TanStack Query.",
+      "challenges": [
+        "Maintaining smooth drag-and-drop and optimistic UI updates across dense task boards.",
+        "Keeping client cache state synchronized across linked tasks, projects, and docs."
+      ]
+    }
+  },
+  {
+    "num": "08 - LEGACY WEB2 PROJECT",
     "badge": null,
     "title": "Pulse Code Voting",
     "desc": "A full-stack voting platform that replaces paper ballots at a university awards ceremony. Voters receive a printed QR ticket, cast one vote from their phone, and watch a live leaderboard; organizers manage events, print and revoke tickets, void ballots, and review insights from an administrative control center.",
@@ -38,74 +311,29 @@ const PROJECTS = [
     ],
     "img": "/projects/pulse-voting.jpg",
     "alt": "Pulse Code Voting preview",
-    "featured": false
+    "featured": false,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "Digital QR-ticket voting platform replacing paper ballots at a university awards ceremony.",
+        "deliverables": [
+          "QR ticket generation, revocation, and single-vote enforcement",
+          "Mobile voting flow and live leaderboard",
+          "Organizer admin center for events and ballot auditing"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "Event setup, QR ticket lifecycle, mobile ballot casting, and live results.",
+        "outOfScope": "Physical badge printing hardware and post-event financial accounting."
+      },
+      "roleSummary": "Full-Stack Developer — built the React/TypeScript frontend and Node.js/Express/Prisma/PostgreSQL backend.",
+      "challenges": [
+        "Preventing duplicate votes per QR ticket while keeping the mobile voting flow fast.",
+        "Supporting real-time leaderboard updates and admin ballot voiding safely."
+      ]
+    }
   },
   {
-    "num": "03 - LEGACY WEB2 PROJECT",
-    "badge": null,
-    "title": "flexchange website",
-    "desc": "Flexchange is a high-conversion marketing website for a Nigerian gift card exchange platform. Built with Next.js 14 and Tailwind CSS, it showcases seamless onboarding flows, persuasive copy, and a modal-based trade initiation system. The site highlights benefits like unbeatable rates, customer testimonials, and a simple three-step process to guide users from interest to trade execution.",
-    "tags": [
-      "Next.js 14",
-      "Tailwind CSS",
-      "React",
-      "Marketing",
-      "Fintech",
-      "Gift Cards"
-    ],
-    "img": "/projects/flexchange.jpg",
-    "alt": "Flexchange website preview",
-    "featured": false
-  },
-  {
-    "num": "04 - LEGACY WEB2 PROJECT",
-    "badge": null,
-    "title": "denurx landing page",
-    "desc": "This React project is a landing page for a telemedicine mobile app that connects patients with healthcare providers. The primary objective of the landing page is to provide information about the app, its features, benefits, and services. It also includes a form for onboarding two user types: patients and healthcare providers using mailchimp.",
-    "tags": [
-      "React",
-      "Tailwind CSS",
-      "Telemedicine",
-      "Healthcare",
-      "Mailchimp"
-    ],
-    "img": "/projects/denurx.png",
-    "alt": "Denurx telemedicine landing page preview",
-    "featured": false
-  },
-  {
-    "num": "05 - LEGACY WEB2 PROJECT",
-    "badge": null,
-    "title": "trading website with webflow",
-    "desc": "This is a website made using webflow, the website showcases the various features of the trading company with well structured contents and sections.",
-    "tags": [
-      "Webflow",
-      "Fintech",
-      "Trading",
-      "Responsive Design"
-    ],
-    "img": "/projects/360-trading.jpg",
-    "alt": "360 Trading website preview",
-    "featured": false
-  },
-  {
-    "num": "06 - WEB3 / BLOCKCHAIN PROJECT",
-    "badge": null,
-    "title": "Basewof Marketing Website",
-    "desc": "A modern and engaging marketing site for BaseWOF \u2014 the first fully decentralized peer-to-peer Wheel of Fortune casino built on the Base blockchain. The website showcases the product, outlines gameplay mechanics, the boost system, DAO governance, and a compelling roadmap, all while reflecting the trustless nature of blockchain gaming.",
-    "tags": [
-      "Web3",
-      "Base Blockchain",
-      "React",
-      "Tailwind CSS",
-      "DeFi / Casino"
-    ],
-    "img": "/projects/basewof.jpg",
-    "alt": "BaseWOF crypto casino marketing site preview",
-    "featured": false
-  },
-  {
-    "num": "07 - AGENCY CONSULTING // KNAPSACK",
+    "num": "09 - AGENCY CONSULTING // KNAPSACK",
     "badge": null,
     "title": "Knapsack",
     "desc": "Professional web consulting and digital architecture platform engineered for service-driven firms and business consultants. Knapsack delivers bespoke web systems focused on high-intent lead generation, technical SEO optimization, and brand authority. Built with a modular React frontend, Tailwind styling, and smooth GSAP micro-interactions, the site incorporates structured schema markup, high-conversion appointment booking funnels, and performance-tuned asset delivery to turn organic search traffic into qualified client engagements.",
@@ -119,10 +347,29 @@ const PROJECTS = [
     ],
     "img": "/projects/knapsack.jpg",
     "alt": "Knapsack web consulting platform preview",
-    "featured": false
+    "featured": false,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "Web consulting and digital architecture platform focused on lead generation and technical SEO.",
+        "deliverables": [
+          "Modular React frontend with GSAP micro-interactions",
+          "Structured schema markup and technical SEO setup",
+          "Appointment booking and lead-capture funnels"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "Public consulting platform, SEO structure, and client booking funnels.",
+        "outOfScope": "Internal CRM billing and multi-tenant client portals."
+      },
+      "roleSummary": "Frontend & Web Engineer — engineered the modular React UI, GSAP animations, and technical SEO architecture.",
+      "challenges": [
+        "Balancing rich GSAP motion with fast initial page loads and Core Web Vitals.",
+        "Structuring semantic markup for clean organic search indexing."
+      ]
+    }
   },
   {
-    "num": "08 - ENTERPRISE CLIENT // ENYATA",
+    "num": "10 - ENTERPRISE CLIENT // ENYATA",
     "badge": null,
     "title": "Enyata Software Engineering",
     "desc": "Enterprise product engineering platform built during tenure as frontend engineer at Enyata, one of Nigeria's premier bespoke software development organizations. The platform showcases enterprise-scale client engineering spanning artificial intelligence, decentralized blockchain applications, and cloud-native infrastructure. Engineered with Next.js, React, Tailwind CSS, and Framer Motion micro-interactions, the solution delivers interactive capability breakdowns, talent showcase portals, and case study journeys optimized to accelerate high-ticket enterprise client acquisitions.",
@@ -136,10 +383,29 @@ const PROJECTS = [
     ],
     "img": "/projects/enyata.jpg",
     "alt": "Enyata custom software engineering platform preview",
-    "featured": false
+    "featured": false,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "Enterprise product engineering platform showcasing AI, blockchain, and cloud-native capabilities.",
+        "deliverables": [
+          "Interactive capability breakdowns and case study journeys",
+          "Talent showcase portals and enterprise inquiry flows",
+          "Next.js + Framer Motion frontend architecture"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "Enterprise marketing platform, capability showcases, and lead-generation flows.",
+        "outOfScope": "Internal HR applicant tracking and project delivery tooling."
+      },
+      "roleSummary": "Frontend Engineer — built interactive Next.js and Framer Motion interfaces for enterprise capability showcases.",
+      "challenges": [
+        "Presenting complex technical capabilities clearly for enterprise decision-makers.",
+        "Keeping page transitions fluid across media-heavy case study sections."
+      ]
+    }
   },
   {
-    "num": "09 - PROPTECH PLATFORM // HUTBAY",
+    "num": "11 - PROPTECH PLATFORM // HUTBAY",
     "badge": null,
     "title": "HutBay Real Estate Marketplace",
     "desc": "A full-scale real estate search marketplace connecting prospective home buyers, tenants, and institutional investors with verified properties across major Nigerian commercial centers including Lagos, Abuja, Port Harcourt, and Ibadan. The application features multi-criteria geolocation filtering (for sale, lease, shortlet, land), verified realtor credentialing badge tiers, and real-time inquiry management backed by Firebase and reactive React state architecture, accompanied by fluid GSAP animation feedback for mobile property browsing.",
@@ -153,12 +419,32 @@ const PROJECTS = [
     ],
     "img": "/projects/hutbay.jpg",
     "alt": "HutBay real estate property search marketplace preview",
-    "featured": false
+    "featured": false,
+    "caseStudy": {
+      "mvpScope": {
+        "summary": "Real estate search marketplace connecting buyers, tenants, and investors with verified listings across Nigeria.",
+        "deliverables": [
+          "Multi-criteria geolocation and property-type filtering",
+          "Verified realtor credentialing badges",
+          "Real-time inquiry management backed by Firebase"
+        ]
+      },
+      "productBoundary": {
+        "inScope": "Property discovery, geolocation filtering, realtor verification badges, and inquiry flows.",
+        "outOfScope": "Mortgage underwriting and legal title transfer processing."
+      },
+      "roleSummary": "Frontend & Integration Engineer — built reactive search filtering, Firebase inquiry flows, and GSAP mobile interactions.",
+      "challenges": [
+        "Keeping multi-criteria search filters responsive across large property datasets.",
+        "Delivering smooth mobile browsing transitions alongside real-time Firebase updates."
+      ]
+    }
   }
 ]
 
 export default function SelectedWorkSection() {
   const [visibleCount, setVisibleCount] = useState(3)
+  const [selectedCaseStudy, setSelectedProject] = useState(null)
 
   const getNextStep = () => {
     if (typeof window !== 'undefined' && window.innerWidth < 768) {
@@ -232,11 +518,39 @@ export default function SelectedWorkSection() {
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                 <div className="lg:col-span-7 bg-[#121316] border border-[#27272a] rounded-none overflow-hidden relative group">
-                  <img
-                    alt={c.alt}
-                    className="w-full h-full object-cover object-top min-h-[360px] lg:min-h-[400px] group-hover:scale-105 transition-transform duration-500"
-                    src={c.img}
-                  />
+                  {c.img ? (
+                    <img
+                      alt={c.alt}
+                      className="w-full h-full object-cover object-top min-h-[360px] lg:min-h-[400px] group-hover:scale-105 transition-transform duration-500"
+                      src={c.img}
+                    />
+                  ) : (
+                    <div className="w-full h-full min-h-[320px] lg:min-h-[400px] p-6 sm:p-8 flex flex-col justify-between bg-[#0b0d11] relative">
+                      <div className="flex items-center justify-between gap-3 border-b border-[#1b2029] pb-4 font-mono text-[10px]">
+                        <span className="text-neutral-400 uppercase tracking-widest">
+                          {c.category}
+                        </span>
+                        <span className="px-2 py-0.5 border border-[#bbf451]/40 text-[#bbf451] uppercase tracking-widest">
+                          {c.arrangement}
+                        </span>
+                      </div>
+                      <div className="py-8">
+                        <span className="text-[10px] font-mono text-neutral-500 uppercase tracking-widest block mb-2">
+                          PRODUCT REFERENCE
+                        </span>
+                        <div className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight font-sans mb-3">
+                          {c.title}
+                        </div>
+                        <div className="text-xs font-mono text-[#bbf451]">
+                          {c.role} · {c.arrangement}
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-between border-t border-[#1b2029] pt-4 font-mono text-[11px] text-neutral-400">
+                        <span className="truncate">{c.url?.replace(/^https?:\/\//, '').replace(/\/$/, '')}</span>
+                        <span className="text-[#bbf451] shrink-0">↗</span>
+                      </div>
+                    </div>
+                  )}
                 </div>
                 <div className="lg:col-span-5 flex flex-col justify-between h-full pt-1">
                   <div>
@@ -253,15 +567,31 @@ export default function SelectedWorkSection() {
                     <h3 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4 font-sans leading-none">
                       {c.title}
                     </h3>
-                    <p className="text-neutral-400 text-xs sm:text-[13px] leading-relaxed mb-3 font-sans">
+                    <p className="text-neutral-400 text-xs sm:text-[13px] leading-relaxed mb-5 font-sans">
                       {c.desc}
                     </p>
-                    <a
-                      className="text-[#bbf451] font-mono text-xs font-semibold hover:underline inline-flex items-center gap-1 mb-6 tracking-wide"
-                      href="#"
-                    >
-                      READ MORE ↘
-                    </a>
+                    {(c.role || c.category || c.arrangement) && (
+                      <div className="flex flex-wrap gap-x-4 gap-y-1.5 mb-5 text-[11px] font-mono text-neutral-300 border-l-2 border-[#bbf451]/60 pl-3">
+                        {c.role && <span>{c.role}</span>}
+                        {c.category && <span className="text-neutral-500">· {c.category}</span>}
+                        {c.arrangement && <span className="text-[#bbf451]">· {c.arrangement}</span>}
+                      </div>
+                    )}
+                    {c.contributions && c.contributions.length > 0 && (
+                      <div className="mb-5">
+                        <span className="text-[9px] font-mono text-neutral-500 uppercase tracking-widest block mb-2">
+                          KEY CONTRIBUTIONS
+                        </span>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-[11px] font-mono text-neutral-300">
+                          {c.contributions.map((item) => (
+                            <div key={item} className="flex items-start gap-1.5">
+                              <span className="text-[#bbf451]">+</span>
+                              <span>{item}</span>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
                     <div className="flex flex-wrap gap-1.5 mb-7 text-[10px] font-mono">
                       {c.tags.map((t) => (
                         <span
@@ -275,15 +605,20 @@ export default function SelectedWorkSection() {
                   </div>
                   <div className="space-y-2 pt-3 border-t border-[#181d27] font-mono text-xs">
                     <div className="flex items-center space-x-5 text-neutral-300">
-                      <a className="hover:text-[#bbf451] flex items-center gap-1 transition-colors" href="#">
-                        Open project ↗
+                      <a
+                        className="hover:text-[#bbf451] flex items-center gap-1 transition-colors"
+                        href={c.url || '#'}
+                        {...(c.url ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                      >
+                        {c.urlLabel || 'View project'} ↗
                       </a>
-                      <a className="hover:text-white flex items-center gap-1 text-neutral-400 transition-colors" href="#">
+                      <button
+                        type="button"
+                        onClick={() => setSelectedProject(c)}
+                        className="hover:text-white flex items-center gap-1 text-neutral-400 transition-colors cursor-pointer"
+                      >
                         Case study ↗
-                      </a>
-                      <a className="hover:text-white flex items-center gap-1 text-neutral-400 transition-colors" href="#">
-                        Source code ⎘
-                      </a>
+                      </button>
                     </div>
                   </div>
                 </div>
@@ -339,6 +674,10 @@ export default function SelectedWorkSection() {
           </div>
         </div>
       </div>
+      <CaseStudyDrawer
+        project={selectedCaseStudy}
+        onClose={() => setSelectedProject(null)}
+      />
     </section>
   )
 }

@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import PortfolioChatbot from '../components/replica/PortfolioChatbot'
+import NewsletterSection from '../components/replica/NewsletterSection'
+import SEO from '../components/SEO'
 
 const CODE_SNIPPET = `type ResourceState<T> = 
   | { state: 'idle' }
@@ -67,6 +69,12 @@ export default function InterfaceContractArticle() {
 
   return (
     <div className="tech-grid min-h-screen bg-[#07080a] text-[#e2e8f0] font-sans selection:bg-[#bbf451] selection:text-black">
+      <SEO
+        title="The Interface is a Contract, Not a Coat of Paint"
+        description="Why UI is the tangible promise of backend system architecture, state predictability, and interface resilience."
+        image="/writing/interface-hero.jpg"
+        type="article"
+      />
       {/* Top Sticky Header */}
       <header className="sticky top-0 z-40 w-full border-b border-[#181d26] bg-[#07080a]/90 backdrop-blur-md">
         <div className="max-w-[900px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between font-mono text-xs">
@@ -254,48 +262,7 @@ export default function InterfaceContractArticle() {
         </div>
 
         {/* Newsletter Section */}
-        <div className="bg-[#090a0d] border border-[#bbf451] p-6 sm:p-10 mb-12">
-          <div className="mb-6">
-            <span className="text-[11px] font-mono text-[#bbf451] uppercase tracking-wider block mb-2">
-              /OCCASIONAL_NOTES
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight leading-tight mb-3 font-sans">
-              Useful notes, when there’s something worth sharing.
-            </h2>
-            <p className="text-xs text-neutral-400 font-sans leading-relaxed max-w-xl">
-              A low-volume digest on product systems, interfaces, and technical work. Your email stays in Boluwatife’s private portfolio list—no third-party tracking.
-            </p>
-          </div>
-
-          <form onSubmit={(e) => e.preventDefault()} className="space-y-4 font-mono">
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-end gap-4">
-              <div className="flex-1 border-b border-[#27272a] pb-2">
-                <input
-                  type="email"
-                  placeholder="you@example.com"
-                  className="w-full bg-transparent border-none p-0 text-sm text-neutral-300 placeholder:text-neutral-600 focus:outline-none focus:ring-0 font-mono"
-                />
-              </div>
-              <button
-                type="submit"
-                className="px-6 py-3 bg-[#bbf451] text-black font-mono font-medium text-xs sm:text-sm tracking-tight hover:bg-[#a3e635] transition-all whitespace-nowrap shrink-0 cursor-pointer"
-              >
-                Join the notes
-              </button>
-            </div>
-            <div className="flex items-center space-x-2 text-[10px] text-neutral-500 pt-1">
-              <input
-                id="article-consent-notes"
-                defaultChecked
-                type="checkbox"
-                className="rounded-none bg-[#111318] border border-[#27272a] text-[#bbf451] focus:ring-0 w-3.5 h-3.5"
-              />
-              <label htmlFor="article-consent-notes">
-                I agree to receive occasional portfolio and writing updates at this address.
-              </label>
-            </div>
-          </form>
-        </div>
+        <NewsletterSection wrapSection={false} source="article-interface-contracts" className="mb-12" />
 
         {/* Bottom Back Link */}
         <div className="text-center font-mono text-xs">

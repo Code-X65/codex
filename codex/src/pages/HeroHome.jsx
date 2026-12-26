@@ -1,10 +1,15 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import heroPortrait from '../assets/hero-portrait.png'
+import SEO from '../components/SEO'
 
 export default function HeroHome() {
   return (
     <div className="w-full relative overflow-hidden bg-primary-container min-h-[calc(100vh-4rem)]">
+      <SEO
+        title="Overview"
+        description="Boluwatife Omoloye (Codex) — Full-Stack & AI Systems Specialist. Designing resilient distributed backends, intelligent autonomous pipelines, and high-performance user interfaces."
+      />
       {/* Architectural Micro-Grid Background Layer */}
       <div className="absolute inset-0 pointer-events-none opacity-25">
         <div className="w-full h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-surface-variant/20 via-surface-container-lowest/80 to-primary-container" />

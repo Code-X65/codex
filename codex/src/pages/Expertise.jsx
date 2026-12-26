@@ -1,9 +1,14 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
+import SEO from '../components/SEO'
 
 export default function Expertise() {
   return (
     <div className="w-full flex flex-col text-on-surface bg-surface min-h-screen">
+      <SEO
+        title="Technical Expertise & System Architecture"
+        description="Comprehensive technical capabilities across distributed systems, AI & LLM tooling, full-stack frameworks, databases, and DevOps infrastructure."
+      />
       {/* SECTION 01: BLUEPRINT HEADER & SCOPE INSTRUMENTATION */}
       <section className="relative w-full max-w-[1480px] mx-auto px-margin-mobile md:px-margin pt-space-xl pb-space-lg bg-surface">
         <div className="flex flex-col gap-space-md">

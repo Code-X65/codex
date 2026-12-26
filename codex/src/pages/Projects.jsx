@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
+import SEO from '../components/SEO'
 
 export default function Projects({ onModuleClick }) {
   const [activeFilter, setActiveFilter] = useState('all')
@@ -17,6 +18,10 @@ export default function Projects({ onModuleClick }) {
 
   return (
     <div className="w-full flex flex-col text-on-surface bg-surface min-h-screen">
+      <SEO
+        title="Engineering Projects & Systems"
+        description="Explore production applications, high-concurrency backends, AI agent pipelines, and interactive interfaces built by Boluwatife Omoloye (Codex)."
+      />
       {/* 01. SECTION INTRO / EDITORIAL HEADER */}
       <section className="w-full max-w-[1480px] mx-auto px-margin-mobile md:px-margin pt-space-xl pb-space-lg bg-surface">
         {/* Top Telemetry Microbar */}

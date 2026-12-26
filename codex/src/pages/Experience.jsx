@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
+import SEO from '../components/SEO'
 
 export default function Experience() {
   const timelineEntries = [
@@ -59,6 +60,10 @@ export default function Experience() {
 
   return (
     <div className="w-full flex flex-col text-on-surface bg-surface min-h-screen">
+      <SEO
+        title="Professional Experience & History"
+        description="Career timeline, roles, and engineering milestones across software engineering, AI agent systems, and full-stack development."
+      />
       {/* 01. SECTION HEADER: INTRODUCTION */}
       <section className="w-full max-w-[1480px] mx-auto px-margin-mobile md:px-margin pt-space-xl pb-space-lg">
         <div className="w-full flex flex-col md:flex-row md:items-end justify-between gap-space-lg pb-space-lg border-b border-outline-variant relative">

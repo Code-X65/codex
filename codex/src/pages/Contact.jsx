@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
+import SEO from '../components/SEO'
 
 export default function Contact({ onModuleClick }) {
   const [copied, setCopied] = useState(false)
@@ -24,6 +25,10 @@ export default function Contact({ onModuleClick }) {
 
   return (
     <div className="w-full flex flex-col text-on-surface bg-surface min-h-screen">
+      <SEO
+        title="Contact & Initiation"
+        description="Initiate collaboration, discuss technical consulting, or inquire about contract full-stack & AI systems engineering with Boluwatife Omoloye."
+      />
       {/* SECTION HEADER & INGRESS TELEMETRY */}
       <section className="w-full max-w-[1480px] mx-auto px-margin-mobile md:px-margin py-space-xl bg-surface-container-lowest relative">
         <div className="flex flex-col gap-space-lg">

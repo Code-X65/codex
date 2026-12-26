@@ -15,6 +15,7 @@ import HireAndFAQSection from '../components/replica/HireAndFAQSection'
 import NewsletterSection from '../components/replica/NewsletterSection'
 import SiteFooter from '../components/replica/SiteFooter'
 import PortfolioChatbot from '../components/replica/PortfolioChatbot'
+import SEO from '../components/SEO'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -85,6 +86,10 @@ export default function ReplicaHome() {
 
   return (
     <div className="tech-grid min-h-screen relative antialiased selection:bg-[#bbf451] selection:text-black md:pl-16 bg-[#07080a] text-[#e2e8f0] font-sans">
+      <SEO
+        title=""
+        description="Portfolio of Boluwatife Omoloye (Codex) — Full-Stack & AI Systems Specialist crafting high-performance interfaces, distributed architectures, and intelligent software."
+      />
       <SidebarNav />
       <main ref={mainRef} className="max-w-[1300px] mx-auto px-4 sm:px-6 pt-12 md:pt-20">
         <HeroSection />
@@ -92,8 +97,8 @@ export default function ReplicaHome() {
         <CapabilitiesSection />
         <OpenSourceSection />
         <WritingSection />
-        <ContactSection />
         <ExperienceSection />
+        <ContactSection />
         <HireAndFAQSection />
         <NewsletterSection />
       </main>

@@ -1,10 +1,15 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import aboutPortrait from '../assets/about-portrait.png'
+import SEO from '../components/SEO'
 
 export default function AboutMe() {
   return (
     <div className="w-full flex flex-col text-on-surface bg-surface min-h-screen">
+      <SEO
+        title="About & Engineering Philosophy"
+        description="Learn about Boluwatife Omoloye (Codex) — full-stack engineer, AI systems specialist, background in distributed systems, systems architecture, and product engineering."
+      />
       {/* SECTION 1: EDITORIAL HEADER & METADATA BANNER */}
       <section className="w-full max-w-[1480px] mx-auto px-margin-mobile md:px-margin pt-space-xl pb-space-lg">
         <motion.div

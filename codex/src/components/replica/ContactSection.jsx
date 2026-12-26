@@ -113,7 +113,8 @@ export default function ContactSection() {
             {/* Download Résumé */}
             <a
               className="flex items-center justify-between py-4 text-neutral-300 hover:text-white transition-colors group"
-              href="#"
+              href="/Boluwatife-Omoloye-Resume.pdf"
+              download="Boluwatife-Omoloye-Resume.pdf"
             >
               <span className="flex items-center gap-3">
                 <svg className="w-4 h-4 text-neutral-400 group-hover:text-white transition-colors" fill="none" stroke="currentColor" strokeWidth="1.75" viewBox="0 0 24 24">

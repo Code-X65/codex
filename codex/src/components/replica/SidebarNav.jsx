@@ -263,8 +263,9 @@ export default function SidebarNav() {
             <div className="flex items-center space-x-3">
               <a
                 className="px-3 py-1.5 rounded-none bg-transparent border border-[#bbf451] text-[#bbf451] font-mono font-bold text-xs hover:bg-[#bbf451] hover:text-black transition-all flex items-center gap-1.5"
-                href="#contact"
-                onClick={(e) => handleLinkClick(e, '#contact')}
+                href="/Boluwatife-Omoloye-Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 RESUME{' '}
                 <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
